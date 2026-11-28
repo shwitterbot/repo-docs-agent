@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repo-docs-agent"
+version = "0.1.0"
+description = "A local documentation agent with a trainable tool policy"
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = []
+
+[project.scripts]
+repo-docs = "repo_docs_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
