@@ -1,0 +1,20 @@
+{"id":"s01","corpus":"starling","query":"How do I install Starling?","expected":"README.md:7-7","first":"search"}
+{"id":"s02","corpus":"starling","query":"Which flag previews sync changes?","expected":"README.md:9-9","first":"search"}
+{"id":"s03","corpus":"starling","query":"Which environment variable overrides the config path?","expected":"docs/configuration.md:4-4","first":"search"}
+{"id":"s04","corpus":"starling","query":"What is the dashboard HTTP port in configuration.md?","expected":"docs/configuration.md:5-5","first":"read"}
+{"id":"s05","corpus":"starling","query":"Find the corruption repair procedure.","expected":"docs/mirror.md:5-5","first":"search"}
+{"id":"s06","corpus":"starling","query":"How do I get mirror status as JSON in docs/mirror.md?","expected":"docs/mirror.md:6-6","first":"read"}
+{"id":"s07","corpus":"starling","query":"Where is authentication configured in security.md?","expected":null,"first":"abstain"}
+{"id":"s08","corpus":"starling","query":"Does configuration.md describe database migrations?","expected":null,"first":"read"}
+{"id":"s09","corpus":"starling","query":"What are the requirements for rendering JPEG thumbnails?","expected":null,"first":"search"}
+{"id":"s10","corpus":"starling","query":"What is the HTTP port in docs/mirror.md?","expected":null,"first":"read"}
+{"id":"b01","corpus":"beacon","query":"Which Python version does the SDK require?","expected":"README.md:6-6","first":"search"}
+{"id":"b02","corpus":"beacon","query":"How do I send pending telemetry before shutdown?","expected":"README.md:7-7","first":"search"}
+{"id":"b03","corpus":"beacon","query":"What is the default retry limit?","expected":"docs/retries.md:3-3","first":"search"}
+{"id":"b04","corpus":"beacon","query":"How do I disable retries in docs/retries.md?","expected":"docs/retries.md:5-5","first":"read"}
+{"id":"b05","corpus":"beacon","query":"Is there a limit on event batch size?","expected":"docs/events.md:4-4","first":"search"}
+{"id":"b06","corpus":"beacon","query":"Are events persisted across process restarts in events.md?","expected":"docs/events.md:6-6","first":"read"}
+{"id":"b07","corpus":"beacon","query":"What authentication does security.md recommend?","expected":null,"first":"abstain"}
+{"id":"b08","corpus":"beacon","query":"How can I change the terminal color scheme?","expected":null,"first":"search"}
+{"id":"b09","corpus":"beacon","query":"Where does events.md discuss enterprise pricing?","expected":null,"first":"read"}
+{"id":"b10","corpus":"beacon","query":"What is the HTTP response timeout for an event batch?","expected":null,"first":"search"}
