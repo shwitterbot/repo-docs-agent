@@ -1,0 +1,37 @@
+{"query": "How do I enable export compression?", "stage": "start", "file_status": "none", "supported": false, "action": "search"}
+{"query": "How do I enable export compression?", "stage": "searched", "file_status": "none", "supported": true, "action": "read"}
+{"query": "How do I enable export compression?", "stage": "read", "file_status": "none", "supported": true, "action": "answer"}
+{"query": "When does a session expire?", "stage": "start", "file_status": "none", "supported": false, "action": "search"}
+{"query": "When does a session expire?", "stage": "searched", "file_status": "none", "supported": true, "action": "read"}
+{"query": "When does a session expire?", "stage": "read", "file_status": "none", "supported": true, "action": "answer"}
+{"query": "Which cache mode is recommended?", "stage": "start", "file_status": "none", "supported": false, "action": "search"}
+{"query": "Which cache mode is recommended?", "stage": "searched", "file_status": "none", "supported": true, "action": "read"}
+{"query": "Which cache mode is recommended?", "stage": "read", "file_status": "none", "supported": true, "action": "answer"}
+{"query": "Where are worker logs stored?", "stage": "start", "file_status": "none", "supported": false, "action": "search"}
+{"query": "Where are worker logs stored?", "stage": "searched", "file_status": "none", "supported": true, "action": "read"}
+{"query": "Where are worker logs stored?", "stage": "read", "file_status": "none", "supported": true, "action": "answer"}
+{"query": "What does guide.md say about restart behavior?", "stage": "start", "file_status": "known", "supported": false, "action": "read"}
+{"query": "What does guide.md say about restart behavior?", "stage": "read", "file_status": "known", "supported": true, "action": "answer"}
+{"query": "Look up the storage quota in quotas.md", "stage": "start", "file_status": "known", "supported": false, "action": "read"}
+{"query": "Look up the storage quota in quotas.md", "stage": "read", "file_status": "known", "supported": true, "action": "answer"}
+{"query": "In options.txt, how do I toggle verbose mode?", "stage": "start", "file_status": "known", "supported": false, "action": "read"}
+{"query": "In options.txt, how do I toggle verbose mode?", "stage": "read", "file_status": "known", "supported": true, "action": "answer"}
+{"query": "Check encoding.md for delimiter settings", "stage": "start", "file_status": "known", "supported": false, "action": "read"}
+{"query": "Check encoding.md for delimiter settings", "stage": "read", "file_status": "known", "supported": true, "action": "answer"}
+{"query": "What is the maximum size according to sizes.md?", "stage": "start", "file_status": "known", "supported": false, "action": "read"}
+{"query": "What is the maximum size according to sizes.md?", "stage": "read", "file_status": "known", "supported": false, "action": "abstain"}
+{"query": "Find token refresh in auth-notes.md", "stage": "start", "file_status": "known", "supported": false, "action": "read"}
+{"query": "Find token refresh in auth-notes.md", "stage": "read", "file_status": "known", "supported": false, "action": "abstain"}
+{"query": "What is the warranty in contract.md?", "stage": "start", "file_status": "missing", "supported": false, "action": "abstain"}
+{"query": "Check orphaned.md for the recovery steps", "stage": "start", "file_status": "missing", "supported": false, "action": "abstain"}
+{"query": "Does archive-v1.txt mention encryption?", "stage": "start", "file_status": "missing", "supported": false, "action": "abstain"}
+{"query": "How much rainfall is expected tomorrow?", "stage": "start", "file_status": "none", "supported": false, "action": "search"}
+{"query": "How much rainfall is expected tomorrow?", "stage": "searched", "file_status": "none", "supported": false, "action": "abstain"}
+{"query": "Can it automatically translate ancient Greek?", "stage": "start", "file_status": "none", "supported": false, "action": "search"}
+{"query": "Can it automatically translate ancient Greek?", "stage": "searched", "file_status": "none", "supported": false, "action": "abstain"}
+{"query": "What orbit should the satellite use?", "stage": "start", "file_status": "none", "supported": false, "action": "search"}
+{"query": "What orbit should the satellite use?", "stage": "searched", "file_status": "none", "supported": false, "action": "abstain"}
+{"query": "What database is powered by celery?", "stage": "start", "file_status": "none", "supported": false, "action": "search"}
+{"query": "What database is powered by celery?", "stage": "searched", "file_status": "none", "supported": false, "action": "abstain"}
+{"query": "What is the compression rate for video calls?", "stage": "start", "file_status": "none", "supported": false, "action": "search"}
+{"query": "What is the compression rate for video calls?", "stage": "searched", "file_status": "none", "supported": false, "action": "abstain"}
