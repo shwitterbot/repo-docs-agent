@@ -77,7 +77,7 @@ def run(index: Index, policy: Policy, query: str) -> Result:
 
         if action == Action.SEARCH and state.stage == Stage.START:
             hits = tuple(index.ranked(query))
-            trace.append(Step(action, f"{len(hits)} candidate lines"))
+            trace.append(Step(action, f"candidate lines: {len(hits)}"))
             state = replace(state, stage=Stage.SEARCHED, hits=hits)
         elif action == Action.READ and state.stage in {Stage.START, Stage.SEARCHED}:
             path = state.explicit
@@ -87,7 +87,7 @@ def run(index: Index, policy: Policy, query: str) -> Result:
                 trace.append(Step(action, "no document selected"))
                 return Result("abstained", None, tuple(trace), "No document was selected.")
             hits = tuple(index.ranked(query, path=path))
-            trace.append(Step(action, f"{path}: {len(hits)} matching lines"))
+            trace.append(Step(action, f"{path}, matching lines: {len(hits)}"))
             state = replace(state, stage=Stage.READ, hits=hits)
         elif action == Action.ANSWER and state.stage == Stage.READ and state.supported:
             evidence = state.hits[0].evidence

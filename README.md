@@ -10,8 +10,8 @@ answer, or abstain. The agent runs locally without an API key or a GPU.
 $ repo-docs ask --repo examples/starling --weights policy.json --trace "Which flag previews sync changes?"
 Preview sync changes with `starling sync --dry-run`.
 Source: README.md:9-9
-  search  2 candidate lines
-  read    README.md: 2 matching lines
+  search  candidate lines: 1
+  read    README.md, matching lines: 1
   answer  README.md:9-9
 ```
 
